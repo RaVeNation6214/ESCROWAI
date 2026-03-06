@@ -1,0 +1,9 @@
+node_modules/
+.env
+artifacts/
+cache/
+typechain-types/
+dist/
+escrow-ai-workflow/node_modules/
+escrow-ai-workflow/dist/
+*.tsbuildinfo

@@ -1,0 +1,14 @@
+staging-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      url: https://ethereum-sepolia-rpc.publicnode.com
+
+  forwarder:
+    address: "0x2AF616FBF4Ca97B3a1bA7484B4ef7A5Ecd48c9b3"
+
+  user-workflow:
+    workflow-name: escrow-ai-workflow
+
+  workflow-artifacts:
+    workflow-path: ./escrow-ai-workflow
+    config-path: ./escrow-ai-workflow/config.staging.json

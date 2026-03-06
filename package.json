@@ -1,0 +1,24 @@
+{
+  "name": "escrow-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:mock": "cross-env USE_MOCK_FORWARDER=true hardhat run scripts/deploy.ts --network sepolia",
+    "create-escrow": "hardhat run scripts/createEscrow.ts --network sepolia",
+    "submit-work": "hardhat run scripts/submitWork.ts --network sepolia",
+    "simulate": "cd escrow-ai-workflow && bun install && cd .. && cre workflow simulate escrow-ai-workflow --target staging-settings"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "ethers": "^6.13.0",
+    "typescript": "^5.7.2",
+    "ts-node": "^10.9.2",
+    "@types/node": "^22.10.5",
+    "dotenv": "^16.4.5",
+    "cross-env": "^7.0.3"
+  }
+}

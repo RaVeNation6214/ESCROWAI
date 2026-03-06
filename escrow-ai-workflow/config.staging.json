@@ -1,0 +1,8 @@
+{
+  "schedule": "*/2 * * * *",
+  "escrowContractAddress": "0x4d31998721c9396E5A590dA26C5d41b1788EB90D",
+  "geminiApiUrl": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+  "geminiApiKey": "AIzaSyCDLToXx0pJDQ0vZrXOhg4ZOo6XVv4RRmk",
+  "chainName": "ethereum-testnet-sepolia",
+  "gasLimit": "500000"
+}

@@ -1,0 +1,6 @@
+name: escrow-ai
+
+workflows:
+  - WorkflowName: escrow-ai-workflow
+    WorkflowID: escrow-ai-workflow-v1
+    WorkflowPath: ./escrow-ai-workflow
